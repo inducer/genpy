@@ -59,15 +59,15 @@ extend-select = [
 extend-ignore = [
     "C90",   # McCabe complexity
     "missing-whitespace-around-arithmetic-operator",
-    "multiple-spaces-after-comma",
-    "tab-after-comma",
     "module-import-not-at-top-of-file",
+    "multiple-spaces-after-comma",
     "non-empty-init-module",
+    "tab-after-comma",
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"test/test_*.py" = ["exec-builtin"]
-"doc/conf.py" = ["exec-builtin"]
+"test/test_*.py" = ["exec"]
+"doc/conf.py" = ["exec"]
 
 [tool.ruff.lint.flake8-quotes]
 docstring-quotes = "double"
